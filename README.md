@@ -1,127 +1,22 @@
-<div align="center">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/hero-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/hero-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/hero-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/hero-dark.svg" width="100%" alt="Ryan Athlawi, ريان الأثلاوي. I build apps and platforms from scratch"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/banner-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/banner-dark.svg" width="100%" alt="Ryan Athlawi — self-taught developer, Jeddah, Saudi Arabia" />
-</picture>
+I'm a self-taught developer in Jeddah, Saudi Arabia. I make desktop tools, web platforms and game-server systems, mostly solo and from start to finish, and most of them speak Arabic first.
 
-</div>
+### Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-about-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-about-dark.svg" width="100%" alt="About" />
-</picture>
+<a href="https://github.com/Ryanathlawi/GameLoot"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-gameloot-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-gameloot-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-gameloot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-gameloot-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-gameloot-dark.svg" width="100%" alt="GamesCollect: Collects the free games Epic, Steam and GOG give away each week"></picture></a>
+<a href="https://github.com/Ryanathlawi/badeel"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-badeel-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-badeel-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-badeel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-badeel-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-badeel-dark.svg" width="100%" alt="Badeel: Switches game accounts on seven platforms without typing a password"></picture></a>
+<a href="https://github.com/Ryanathlawi/dropship-ar"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-dropship-ar-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-dropship-ar-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-dropship-ar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-dropship-ar-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-dropship-ar-dark.svg" width="100%" alt="Dropship AR: Picks your Overwatch 2 region from a live map of the servers"></picture></a>
+<a href="https://github.com/Ryanathlawi/wun-studio"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-studio-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-studio-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-studio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-studio-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-studio-dark.svg" width="100%" alt="Wun Studio: Edits GTA V and FiveM textures, then packs them for your server"></picture></a>
+<a href="https://github.com/Ryanathlawi/wun-cut"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-cut-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-cut-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-cut-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-cut-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-wun-cut-dark.svg" width="100%" alt="Wun Cut: An Arabic video editor for the desktop that works offline"></picture></a>
+<a href="https://github.com/Ryanathlawi/chatterino-ar"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-chatterino-ar-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-chatterino-ar-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-chatterino-ar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-chatterino-ar-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-chatterino-ar-dark.svg" width="100%" alt="Chatterino AR: Twitch chat in Arabic, right to left, with the stream on top"></picture></a>
+<a href="https://github.com/Ryanathlawi/twitch-adblock-ar"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-twitch-adblock-ar-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-twitch-adblock-ar-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-twitch-adblock-ar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-twitch-adblock-ar-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-twitch-adblock-ar-dark.svg" width="100%" alt="Twitch Adblock AR: A Chrome extension that plays Twitch without the video ads"></picture></a>
+<a href="https://github.com/Ryanathlawi/fivem-frameworks"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-fivem-frameworks-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-fivem-frameworks-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-fivem-frameworks-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-fivem-frameworks-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/project-fivem-frameworks-dark.svg" width="100%" alt="FiveM Frameworks: Completes QBCore, Qbox and ESX functions while you type"></picture></a>
 
+[See all repositories](https://github.com/Ryanathlawi?tab=repositories)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/about-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/about-dark.svg" width="100%" alt="I build desktop tools, game-server systems, and web apps — mostly solo, end to end. My bias is toward clean architecture, dark minimal interfaces, and code that is still readable six months later." />
-</picture>
+### What I work with
 
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stack-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stack-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stack-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stack-dark.svg" width="100%" alt="Languages: Rust, Python, TypeScript, JavaScript, Lua, Go. Interfaces: React, Next.js, Qt, egui. Services: Node.js, Express, Redis, Vercel"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-stack-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-stack-dark.svg" width="100%" alt="Tech Stack" />
-</picture>
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stack-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stack-dark.svg" width="100%" alt="Tech stack" />
-</picture>
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-projects-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-projects-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-projects-dark.svg" width="100%" alt="Featured Projects" />
-</picture>
-
-
-<a href="https://github.com/Ryanathlawi/dropship-ar"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-dropship-ar-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-dropship-ar-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-dropship-ar-dark.svg" width="100%" alt="dropship-ar: " />
-</picture></a>
-
-<a href="https://github.com/Ryanathlawi/wun-studio"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-wun-studio-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-wun-studio-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-wun-studio-dark.svg" width="100%" alt="wun-studio: GTA V and FiveM toolkit — YTD texture editing, clothing validator…" />
-</picture></a>
-
-<a href="https://github.com/Ryanathlawi/twitch-adblock-ar"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-twitch-adblock-ar-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-twitch-adblock-ar-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-twitch-adblock-ar-dark.svg" width="100%" alt="twitch-adblock-ar: " />
-</picture></a>
-
-<a href="https://github.com/Ryanathlawi/chatterino-ar"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-chatterino-ar-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-chatterino-ar-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/proj-chatterino-ar-dark.svg" width="100%" alt="chatterino-ar: " />
-</picture></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-stats-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-stats-dark.svg" width="100%" alt="GitHub Stats" />
-</picture>
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stats-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/stats-dark.svg" width="100%" alt="GitHub statistics" />
-</picture>
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/langs-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/langs-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/langs-dark.svg" width="100%" alt="Language distribution" />
-</picture>
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/activity-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/activity-dark.svg" width="100%" alt="Contribution activity" />
-</picture>
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-connect-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-connect-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/sec-connect-dark.svg" width="100%" alt="Connect" />
-</picture>
-
-
-<div align="center">
-
-<a href="https://athlawi.vercel.app"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/btn-site-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/btn-site-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/btn-site-dark.svg" width="300" alt="Portfolio: athlawi.vercel.app" />
-</picture></a>
-
-<a href="https://github.com/Ryanathlawi?tab=repositories"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/btn-repos-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/btn-repos-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/btn-repos-dark.svg" width="300" alt="GitHub: all repositories" />
-</picture></a>
-
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/footer-light.svg" />
-  <img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/footer-dark.svg" width="100%" alt="" />
-</picture>
-
-</div>
+<a href="https://athlawi.vercel.app"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/contact-narrow-dark.svg"><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/contact-narrow-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/contact-light.svg"><img src="https://raw.githubusercontent.com/Ryanathlawi/Ryanathlawi/main/.assets/contact-dark.svg" width="100%" alt="Have an app in mind? Write to me at athlawi.vercel.app"></picture></a>
