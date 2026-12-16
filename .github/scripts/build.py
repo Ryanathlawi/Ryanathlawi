@@ -27,7 +27,7 @@ THEMES = {
 }
 
 PROJECTS = [
-    ("GameLoot", "GamesCollect", "جامع الألعاب", "TypeScript", "Collects the free games Epic, Steam and GOG give away each week", "coin"),
+    ("GamesCollect", "GamesCollect", "جامع الألعاب", "TypeScript", "Collects the free games Epic, Steam and GOG give away each week", "coin"),
     ("badeel", "Badeel", "بديل", "Rust", "Switches game accounts on seven platforms without typing a password", "swap"),
     ("dropship-ar", "Dropship AR", "دروب شيب", "Rust", "Picks your Overwatch 2 region from a live map of the servers", "globe"),
     ("wun-studio", "Wun Studio", "ون ستوديو", "Python", "Edits GTA V and FiveM textures, then packs them for your server", "texture"),
